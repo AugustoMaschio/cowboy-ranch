@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cowboy Ranch</title>
+    <link rel="stylesheet" href="./bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbar-main" data-bs-smooth-scroll="true" tabindex="0">
+    <nav id="navbar-main" class="navbar navbar-expand-lg navbar-dark fixed-top">
+            <div class="container">
+                <a class="navbar-brand fs-3 fw-bold" href="#inicio">
+                    Cowboy Ranch
+                </a>
+
+                <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu" type="button">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto text-end">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#inicio">Início</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#universo-cowboy">Universo Cowboy</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    <header class="hero text-white" id="inicio">
+        <div class="container text-center py-4">
+            <h1 class="fs-3 fw-bold mb-3">Viva o espírito do velho oeste</h1>
+            <p class="mb-0">Tradição, cavalos e vida no campo</p>
+        </div>
+    </header>
+
+    <main>
+        <div id="carousel-ranch" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carousel-ranch" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#carousel-ranch" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#carousel-ranch" data-bs-slide-to="2"></button>
+            </div>
+
+            <div class="carousel-inner">
+                <div class="carousel-item active" data-bs-interval="3000">
+                    <img src="https://images.unsplash.com/photo-1553284965-83fd3e82fa5a" class="d-block w-100" alt="Cavalo no campo">
+                </div>
+
+                <div class="carousel-item" data-bs-interval="3000">
+                    <img src="https://images.unsplash.com/photo-1521583621977-c63c261f3054?q=80&w=1600&auto=format&fit=crop" class="d-block w-100" alt="Touro">
+                </div>
+
+                <div class="carousel-item" data-bs-interval="3000">
+                    <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef" class="d-block w-100" alt="Paisagem rural">
+                </div>
+            </div>
+
+            <button type="button" class="carousel-control-prev" data-bs-target="#carousel-ranch" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button type="button" class="carousel-control-next" data-bs-target="#carousel-ranch" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+
+        <section id="universo-cowboy" class="py-5">
+            <div class="container">
+                <h2 class="text-center mb-4">Universo Cowboy</h2>
+
+                <div class="row g-4">
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100 shadow">
+                            <img src="https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?q=80&w=1200&auto=format&fit=crop" class="card-img-top" alt="Cavalo">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title">Cavalos</h3>
+                                <p class="card-text">Companheiros essenciais da vida no campo e símbolo da cultura cowboy.</p>
+                                <a href="#" class="btn btn-dark mt-auto">Ver mais</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100 shadow">
+                            <img src="https://images.unsplash.com/photo-1521583621977-c63c261f3054?q=80&w=1600&auto=format&fit=crop" class="card-img-top" alt="Touro">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title">Touros</h3>
+                                <p class="card-text">Força, tradição e imponência que representam o verdadeiro espírito do campo.</p>
+                                <a href="#" class="btn btn-dark mt-auto">Ver mais</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100 shadow">
+                            <img src="https://images.unsplash.com/photo-1685167222393-630c9e3727e2?q=80&w=1004&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top" alt="Rodeio">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title">Rodeios</h3>
+                                <p class="card-text">Adrenalina, tradição e paixão country.</p>
+                                <a href="#" class="btn btn-dark mt-auto">Ver mais</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100 shadow">
+                            <img src="https://plus.unsplash.com/premium_photo-1677574872281-7d1403669e6e?q=80&w=871&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top" alt="Cowboy montado">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title">Ranchos</h3>
+                                <p class="card-text">A tranquilidade e liberdade da vida rural.</p>
+                                <a href="#" class="btn btn-dark mt-auto">Ver mais</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100 shadow">
+                            <img src="https://images.unsplash.com/photo-1661706337453-3c40e169f8c9?q=80&w=876&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top" alt="Sela">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title">Selas</h3>
+                                <p class="card-text">Conforto e tradição para cavaleiros.</p>
+                                <a href="#" class="btn btn-dark mt-auto">Ver mais</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100 shadow">
+                            <img src="https://images.unsplash.com/photo-1531399395381-6603d3b9899f?q=80&w=838&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top" alt="Chapéus">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title">Chapéus</h3>
+                                <p class="card-text">Um símbolo clássico da cultura western.</p>
+                                <a href="#" class="btn btn-dark mt-auto">Ver mais</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-4">
+        <div class="container">
+            <p class="mb-0">
+                &copy; 2026 Cowboy Ranch - Todos os direitos reservados
+            </p>
+        </div>
+    </footer>
+
+    <script src="./bootstrap.bundle.min.js"></script>
+
+    <script>
+        window.addEventListener('load', () => {
+            updateNavbarScrollState();
+        });
+
+        window.addEventListener('scroll', () => {
+            updateNavbarScrollState();
+        });
+
+        function updateNavbarScrollState() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 0) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        }
+
+        document.addEventListener('click', (e) => {
+            const link = e.target.closest('[href^="#"]');
+            
+            if (!link) return;
+
+            const targetId = link.getAttribute('href');
+            const target = document.querySelector(targetId);
+
+            if (!target) return;
+
+            e.preventDefault();
+
+            const navbarHeight = document.querySelector('.navbar').offsetHeight;
+            const targetPosition = target.offsetTop - navbarHeight - 20;
+
+            window.scrollTo({
+                top: targetPosition,
+                behavior: 'smooth'
+            });
+
+            history.pushState(null, null, targetId);
+        });
+    </script>
+</body>
+</html>
