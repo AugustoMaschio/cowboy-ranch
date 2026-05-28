@@ -26,7 +26,7 @@ Landing page responsiva desenvolvida com Bootstrap, inspirada no universo countr
 
 ## Link do projeto
 
-Em breve: link da Vercel
+https://cowboy-ranch.vercel.app/
 
 ## Autor
 
